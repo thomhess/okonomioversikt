@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Personvernerklæring — Økonomioversikt</title>
+<style>
+  :root {
+    --bg: #ffffff; --fg: #1a1a1a; --muted: #5c5c5c;
+    --border: #e2e2e2; --accent: #0b5c3b; --card: #f7f7f6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #16181a; --fg: #e8e8e6; --muted: #a0a29f;
+      --border: #2e3134; --accent: #6fc79b; --card: #1e2124;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #16181a; --fg: #e8e8e6; --muted: #a0a29f;
+    --border: #2e3134; --accent: #6fc79b; --card: #1e2124;
+  }
+  * { box-sizing: border-box; }
+  body {
+    background: var(--bg); color: var(--fg);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+    margin: 0; padding: 3rem 1.25rem 5rem;
+  }
+  main { max-width: 44rem; margin: 0 auto; }
+  h1 { font-size: 1.75rem; line-height: 1.25; margin: 0 0 .4rem; letter-spacing: -.01em; }
+  h2 {
+    font-size: 1.05rem; margin: 2.4rem 0 .6rem; letter-spacing: .02em;
+    text-transform: uppercase; color: var(--accent);
+  }
+  .updated { color: var(--muted); font-size: .875rem; margin: 0 0 2rem; }
+  p { margin: 0 0 1rem; }
+  ul { margin: 0 0 1rem; padding-left: 1.3rem; }
+  li { margin-bottom: .45rem; }
+  a { color: var(--accent); }
+  .lead {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: .6rem; padding: 1.1rem 1.25rem; margin: 0 0 1rem;
+  }
+  .lead p:last-child { margin-bottom: 0; }
+  footer {
+    margin-top: 3.5rem; padding-top: 1.25rem; border-top: 1px solid var(--border);
+    color: var(--muted); font-size: .875rem;
+  }
+  footer a { margin-right: 1rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Personvernerklæring</h1>
+  <p class="updated">Økonomioversikt · sist oppdatert 12. august 2026</p>
+
+  <div class="lead">
+    <p>
+      Økonomioversikt er en privat husholdningsapplikasjon som brukes av to
+      personer: utvikleren og dennes ektefelle. Den er ikke en tjeneste som
+      tilbys andre, og har ingen brukere utover disse to.
+    </p>
+  </div>
+
+  <h2>Hvilke opplysninger som behandles</h2>
+  <p>
+    Applikasjonen henter, via Enable Banking, følgende fra bankkontoer og
+    kredittkortkontoer som tilhører de to brukerne selv:
+  </p>
+  <ul>
+    <li>Kontoopplysninger: kontonummer eller IBAN, maskert kortnummer, kontotype, valuta og kontoinnehavers navn</li>
+    <li>Saldo</li>
+    <li>Transaksjoner: dato, beløp, valuta, betalingsmottaker og transaksjonstekst</li>
+  </ul>
+  <p>
+    Det behandles ingen opplysninger om andre personer enn de to brukerne selv,
+    ut over navn på betalingsmottakere slik disse fremkommer i bankens egne
+    transaksjonstekster.
+  </p>
+
+  <h2>Formål</h2>
+  <p>
+    Det eneste formålet er å gi de to brukerne en samlet oversikt over eget
+    forbruk, fordelt på tidsperiode og kategori. Opplysningene brukes ikke til
+    noe annet.
+  </p>
+
+  <h2>Rettslig grunnlag</h2>
+  <p>
+    Behandlingen skjer på grunnlag av uttrykkelig samtykke. Hver kontoinnehaver
+    gir sitt eget samtykke ved å autentisere seg med BankID direkte hos sin egen
+    bank. Ingen deler innloggingsinformasjon med noen andre.
+  </p>
+
+  <h2>Lagring</h2>
+  <p>
+    Alle opplysninger lagres utelukkende lokalt på brukerens egen datamaskin, i
+    en databasefil som ikke er tilgjengelig over internett. Applikasjonen kjører
+    bare på maskinens egen lokale nettverksgrensesnitt.
+  </p>
+  <p>
+    Det finnes ingen server, ingen skylagring, ingen sikkerhetskopi til
+    tredjepart, og ingen database som er nåbar utenfra.
+  </p>
+
+  <h2>Deling med tredjeparter</h2>
+  <p>
+    Ingen opplysninger deles med, selges til, overføres til eller behandles av
+    tredjeparter. Den eneste eksterne parten som er involvert er Enable Banking,
+    som formidler kontoopplysningene fra bankene på oppdrag fra brukeren, i
+    henhold til sine egne vilkår.
+  </p>
+  <p>
+    Det er ingen analyseverktøy, ingen sporing, ingen informasjonskapsler, ingen
+    annonsering og ingen profilering.
+  </p>
+
+  <h2>Lagringstid</h2>
+  <p>
+    Opplysningene beholdes så lenge brukeren selv ønsker å ha historikk
+    tilgjengelig, og slettes ved å fjerne den lokale databasefilen.
+  </p>
+
+  <h2>Rettigheter og tilbaketrekking av samtykke</h2>
+  <p>
+    Ettersom brukerne er de samme personene som eier opplysningene, har de full
+    tilgang, retting og sletting til enhver tid.
+  </p>
+  <p>
+    Samtykke til kontotilgang kan trekkes tilbake når som helst i egen nettbank,
+    eller ved å la samtykket utløpe uten å fornye det. Tilgangen opphører
+    umiddelbart når samtykket trekkes.
+  </p>
+
+  <h2>Kontakt</h2>
+  <p>
+    Henvendelser kan rettes til utvikleren via
+    <a href="https://github.com/thomhess">github.com/thomhess</a>.
+  </p>
+
+  <footer>
+    <a href="../">Forside</a>
+    <a href="../vilkar/">Vilkår for bruk</a>
+  </footer>
+</main>
+</body>
+</html>

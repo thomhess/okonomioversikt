@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Økonomioversikt</title>
+<style>
+  :root {
+    --bg: #ffffff; --fg: #1a1a1a; --muted: #5c5c5c;
+    --border: #e2e2e2; --accent: #0b5c3b; --card: #f7f7f6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #16181a; --fg: #e8e8e6; --muted: #a0a29f;
+      --border: #2e3134; --accent: #6fc79b; --card: #1e2124;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #16181a; --fg: #e8e8e6; --muted: #a0a29f;
+    --border: #2e3134; --accent: #6fc79b; --card: #1e2124;
+  }
+  * { box-sizing: border-box; }
+  body {
+    background: var(--bg); color: var(--fg);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+    margin: 0; padding: 4rem 1.25rem 5rem;
+  }
+  main { max-width: 40rem; margin: 0 auto; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 .75rem; letter-spacing: -.015em; }
+  p { margin: 0 0 1.1rem; }
+  .muted { color: var(--muted); }
+  nav { display: grid; gap: .75rem; margin-top: 2.25rem; }
+  nav a {
+    display: block; text-decoration: none; color: inherit;
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: .6rem; padding: 1rem 1.15rem;
+  }
+  nav a:hover { border-color: var(--accent); }
+  nav strong { display: block; color: var(--accent); margin-bottom: .15rem; }
+  nav span { color: var(--muted); font-size: .9rem; }
+  footer {
+    margin-top: 3.5rem; padding-top: 1.25rem; border-top: 1px solid var(--border);
+    color: var(--muted); font-size: .875rem;
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Økonomioversikt</h1>
+  <p class="muted">
+    Privat husholdningsapplikasjon for oversikt over eget forbruk, basert på
+    kontoinformasjon hentet via PSD2.
+  </p>
+  <p>
+    Applikasjonen kjører lokalt på egen maskin og brukes av to personer.
+    Den er ikke en tjeneste som tilbys andre, og henter kun opplysninger fra
+    kontoer brukerne selv eier, med samtykke gitt med BankID.
+  </p>
+
+  <nav>
+    <a href="./personvern/">
+      <strong>Personvernerklæring</strong>
+      <span>Hvilke opplysninger som behandles, hvor de lagres, og hvordan samtykke trekkes tilbake</span>
+    </a>
+    <a href="./vilkar/">
+      <strong>Vilkår for bruk</strong>
+      <span>Omfang, kun lesetilgang til kontoinformasjon, og ansvarsfraskrivelse</span>
+    </a>
+  </nav>
+
+  <footer>Sist oppdatert 12. august 2026</footer>
+</main>
+</body>
+</html>

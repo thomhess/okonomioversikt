@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vilkår for bruk — Økonomioversikt</title>
+<style>
+  :root {
+    --bg: #ffffff; --fg: #1a1a1a; --muted: #5c5c5c;
+    --border: #e2e2e2; --accent: #0b5c3b; --card: #f7f7f6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #16181a; --fg: #e8e8e6; --muted: #a0a29f;
+      --border: #2e3134; --accent: #6fc79b; --card: #1e2124;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #16181a; --fg: #e8e8e6; --muted: #a0a29f;
+    --border: #2e3134; --accent: #6fc79b; --card: #1e2124;
+  }
+  * { box-sizing: border-box; }
+  body {
+    background: var(--bg); color: var(--fg);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+    margin: 0; padding: 3rem 1.25rem 5rem;
+  }
+  main { max-width: 44rem; margin: 0 auto; }
+  h1 { font-size: 1.75rem; line-height: 1.25; margin: 0 0 .4rem; letter-spacing: -.01em; }
+  h2 {
+    font-size: 1.05rem; margin: 2.4rem 0 .6rem; letter-spacing: .02em;
+    text-transform: uppercase; color: var(--accent);
+  }
+  .updated { color: var(--muted); font-size: .875rem; margin: 0 0 2rem; }
+  p { margin: 0 0 1rem; }
+  ul { margin: 0 0 1rem; padding-left: 1.3rem; }
+  li { margin-bottom: .45rem; }
+  a { color: var(--accent); }
+  .lead {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: .6rem; padding: 1.1rem 1.25rem; margin: 0 0 1rem;
+  }
+  .lead p:last-child { margin-bottom: 0; }
+  footer {
+    margin-top: 3.5rem; padding-top: 1.25rem; border-top: 1px solid var(--border);
+    color: var(--muted); font-size: .875rem;
+  }
+  footer a { margin-right: 1rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Vilkår for bruk</h1>
+  <p class="updated">Økonomioversikt · sist oppdatert 12. august 2026</p>
+
+  <div class="lead">
+    <p>
+      Økonomioversikt er personlig, ikke-kommersiell programvare. Den tilbys
+      ikke som en tjeneste til andre, har ingen kunder, og har ingen brukere ut
+      over utvikleren og dennes ektefelle.
+    </p>
+  </div>
+
+  <h2>Hva applikasjonen gjør</h2>
+  <p>
+    Applikasjonen henter transaksjoner og kontoopplysninger fra brukernes egne
+    bank- og kredittkortkontoer, kategoriserer transaksjonene, og viser en samlet
+    oversikt over forbruk fordelt på tidsperiode og kategori.
+  </p>
+
+  <h2>Kun kontoinformasjon — ingen betalinger</h2>
+  <p>
+    Applikasjonen bruker utelukkende kontoinformasjonstjenester (AIS). Den har
+    ingen funksjonalitet for å initiere betalinger (PIS), overføre penger, eller
+    endre noe som helst hos banken. Tilgangen er utelukkende lesetilgang.
+  </p>
+  <p>
+    Det finnes ingen betalingsfunksjonalitet, ingen abonnement og ingen
+    transaksjoner mellom brukeren og utvikleren.
+  </p>
+
+  <h2>Samtykke</h2>
+  <p>
+    Tilgang til en konto forutsetter at kontoinnehaveren selv har gitt
+    uttrykkelig samtykke ved å autentisere seg med BankID hos sin egen bank.
+    Samtykket er tidsbegrenset og må fornyes jevnlig.
+  </p>
+  <p>
+    Samtykke kan trekkes tilbake når som helst i egen nettbank. Tilgangen
+    opphører umiddelbart.
+  </p>
+
+  <h2>Bruk og drift</h2>
+  <p>
+    Applikasjonen kjører lokalt på brukerens egen datamaskin. Brukeren er selv
+    ansvarlig for å sikre maskinen, og for å beskytte den private nøkkelen som
+    brukes til å signere forespørsler mot Enable Banking.
+  </p>
+
+  <h2>Ansvarsfraskrivelse</h2>
+  <p>
+    Programvaren leveres som den er, uten garantier av noen art. Den er et
+    privat verktøy for oversikt, og er ikke et regnskapssystem. Tallene den viser
+    skal ikke legges til grunn for regnskap, skatt eller andre formelle
+    sammenhenger.
+  </p>
+  <p>
+    Bankens egne opplysninger er alltid den autoritative kilden. Transaksjoner
+    som ennå ikke er bokført kan endre både beløp og dato før de er endelige.
+  </p>
+
+  <h2>Endringer</h2>
+  <p>
+    Disse vilkårene kan oppdateres. Gjeldende versjon er den som er publisert på
+    denne siden.
+  </p>
+
+  <h2>Kontakt</h2>
+  <p>
+    Henvendelser kan rettes til utvikleren via
+    <a href="https://github.com/thomhess">github.com/thomhess</a>.
+  </p>
+
+  <footer>
+    <a href="../">Forside</a>
+    <a href="../personvern/">Personvernerklæring</a>
+  </footer>
+</main>
+</body>
+</html>
